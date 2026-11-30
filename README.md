@@ -86,3 +86,12 @@ Pilih peran yang sesuai pada halaman login. Admin dapat mengubah peran akun demo
 - Ekspor CSV berfokus pada laporan persediaan; cetak menggunakan fitur cetak peramban.
 - Akun demo tidak dapat membuat/menghapus akun baru atau mengganti password melalui antarmuka.
 - Bukan sistem internal PT Mulia Industrindo dan tidak memuat data asli perusahaan.
+---
+
+## Website Demo
+
+Proyek SIM Pergudangan dapat diakses melalui GitHub Pages.
+
+**Live Demo:** https://faismln14-svg.github.io/sim-pergudangan/
+
+Website deployment update.
