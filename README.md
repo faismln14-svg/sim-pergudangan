@@ -1,7 +1,7 @@
 
 <!-- ========================================= -->
-<!-- SIM PERGUDANGAN | PROJECT DOCUMENTATION  -->
-<!-- Developer: M. Fais Maulana               -->
+<!-- SIM PERGUDANGAN | PROJECT DOCUMENTATION    -->
+<!-- Developer: M. Fais Maulana                -->
 <!-- ========================================= -->
 
 <div align="center">
@@ -23,11 +23,14 @@
 <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
 
-<p>
-Sistem informasi untuk pengelolaan data barang,
-pencatatan barang masuk dan keluar, monitoring stok,
-serta penyusunan laporan pergudangan.
-</p>
+Sistem informasi untuk pengelolaan data barang, pencatatan barang masuk dan keluar, monitoring stok, serta penyusunan laporan pergudangan.
+
+<br/>
+
+[PROJECT OVERVIEW](#-project-overview) ·
+[FEATURES](#-main-features) ·
+[SCREENSHOTS](#-application-screenshots) ·
+[TECHNOLOGY](#-technology-stack)
 
 </div>
 
@@ -39,7 +42,9 @@ SIM Pergudangan merupakan prototype aplikasi berbasis web yang dikembangkan untu
 
 Aplikasi ini dirancang untuk membantu proses administrasi gudang melalui pengelolaan data barang, pencatatan aktivitas barang masuk dan keluar, monitoring persediaan, serta penyajian laporan.
 
-Proyek ini dikembangkan sebagai implementasi pembelajaran mengenai sistem informasi, manajemen persediaan, dan pengembangan aplikasi berbasis web.
+Proyek ini menggunakan studi simulasi lingkungan pergudangan PT Mulia Industrindo sebagai konteks pengembangan.
+
+Proyek dikembangkan sebagai implementasi pembelajaran mengenai sistem informasi, manajemen persediaan, dan pengembangan aplikasi berbasis web.
 
 ### 🎯 Project Objectives
 
@@ -60,49 +65,52 @@ Proyek ini dikembangkan sebagai implementasi pembelajaran mengenai sistem inform
 
 ### 📦 01. Data Barang
 
-Pengelolaan katalog dan informasi barang.
+Pengelolaan katalog barang, kode barang, kategori, spesifikasi, dan informasi stok.
 
 </td>
 <td width="50%">
 
 ### 📥 02. Barang Masuk
 
-Pencatatan penerimaan barang ke gudang.
+Pencatatan penerimaan barang ke gudang dan penambahan saldo persediaan.
 
 </td>
 </tr>
+
 <tr>
 <td>
 
 ### 📤 03. Barang Keluar
 
-Pencatatan pengeluaran barang dari gudang.
+Pencatatan pengeluaran barang dan pengurangan saldo persediaan.
 
 </td>
 <td>
 
 ### 📊 04. Stok & Opname
 
-Monitoring persediaan dan pemeriksaan stok.
+Monitoring persediaan dan pemeriksaan kesesuaian stok.
 
 </td>
 </tr>
+
 <tr>
 <td>
 
 ### 📑 05. Laporan
 
-Penyajian laporan barang masuk dan keluar.
+Penyajian laporan persediaan serta aktivitas barang masuk dan keluar.
 
 </td>
 <td>
 
 ### 📍 06. Lokasi Gudang
 
-Pengelolaan informasi lokasi penyimpanan.
+Pengelolaan informasi lokasi penyimpanan barang.
 
 </td>
 </tr>
+
 <tr>
 <td colspan="2">
 
@@ -113,6 +121,69 @@ Pengelolaan pengguna dan konfigurasi sistem.
 </td>
 </tr>
 </table>
+
+### ✨ Additional System Features
+
+- Dashboard ringkasan persediaan.
+- Pencarian dan filter data barang.
+- Informasi stok minimum.
+- Informasi aktivitas pergudangan.
+- Pengaturan hak akses berdasarkan peran pengguna.
+- Ekspor laporan ke CSV dan fitur cetak laporan.
+
+---
+
+## 🖥️ APPLICATION SCREENSHOTS
+
+Berikut merupakan dokumentasi tampilan aplikasi SIM Pergudangan.
+
+### 01. Login Page
+
+Halaman autentikasi untuk mengakses aplikasi berdasarkan peran pengguna.
+
+<div align="center">
+<img src="./login.png" width="100%" alt="SIM Pergudangan Login Page"/>
+</div>
+
+### 02. Dashboard Overview
+
+Dashboard menampilkan ringkasan informasi persediaan, jumlah barang, transaksi masuk dan keluar, serta pergerakan barang.
+
+<div align="center">
+<img src="./dashboard.png" width="100%" alt="SIM Pergudangan Dashboard"/>
+</div>
+
+### 03. Data Barang
+
+Halaman pengelolaan katalog barang yang mencakup kode barang, nama barang, kategori, spesifikasi, stok, lokasi, dan status persediaan.
+
+<div align="center">
+<img src="./data-barang.png" width="100%" alt="Data Barang"/>
+</div>
+
+### 04. Barang Masuk
+
+Halaman pencatatan penerimaan barang untuk mendokumentasikan penambahan persediaan.
+
+<div align="center">
+<img src="./barang-masuk.png" width="100%" alt="Barang Masuk"/>
+</div>
+
+### 05. Barang Keluar
+
+Halaman pencatatan pengeluaran barang untuk memonitor pergerakan stok keluar.
+
+<div align="center">
+<img src="./barang-keluar.png" width="100%" alt="Barang Keluar"/>
+</div>
+
+### 06. Laporan Persediaan
+
+Halaman laporan untuk melihat informasi stok, transaksi barang masuk dan keluar, serta melakukan ekspor CSV dan pencetakan laporan.
+
+<div align="center">
+<img src="./laporan.png" width="100%" alt="Laporan Persediaan"/>
+</div>
 
 ---
 
@@ -146,7 +217,8 @@ Pengelolaan pengguna dan konfigurasi sistem.
 2. Barang masuk dicatat ketika terjadi penerimaan barang.
 3. Barang keluar dicatat ketika terjadi pengeluaran barang.
 4. Informasi stok digunakan untuk monitoring persediaan.
-5. Laporan digunakan untuk melihat aktivitas barang masuk dan keluar.
+5. Stock opname digunakan untuk pemeriksaan persediaan.
+6. Laporan digunakan untuk melihat aktivitas barang masuk dan keluar.
 
 ---
 
@@ -182,10 +254,20 @@ Pengelolaan pengguna dan konfigurasi sistem.
 sim-pergudangan/
 │
 ├── .github/
+│   └── workflows/
+│
+├── assets/ (optional)
+│
+├── index.html
 │
 ├── sim-pergudangan-banner.png
 │
-├── index.html
+├── login.png
+├── dashboard.png
+├── data-barang.png
+├── barang-masuk.png
+├── barang-keluar.png
+├── laporan.png
 │
 └── README.md
 ```
@@ -262,21 +344,25 @@ Proyek ini dikembangkan sebagai implementasi pembelajaran mengenai:
 
 <div align="center">
 
+<img src="https://github.com/faisml14-svg.png" width="120" alt="FAIS GitHub Profile"/>
+
 ### M. FAIS MAULANA
 
-Informatics Engineering Student | UHAMKA
+**Informatics Engineering Student | UHAMKA**
 
 Warehouse Administrator | Aspiring IT Support
 
-<a href="https://github.com/faismln14-svg">
-<img src="https://img.shields.io/badge/GitHub-faismln14--svg-181717?style=for-the-badge&logo=github"/>
+<br/>
+
+<a href="https://github.com/faisml14-svg">
+<img src="https://img.shields.io/badge/GitHub-faisml14--svg-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://faismln14-svg.github.io/portofolio-pais">
+<a href="https://faisml14-svg.github.io/portofolio-pais">
 <img src="https://img.shields.io/badge/Portfolio-FAIS-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
-<a href="mailto:faismln14@gmail.com">
+<a href="mailto:faisml14@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-0078D4?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
