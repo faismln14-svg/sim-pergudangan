@@ -1,5 +1,14 @@
 
+<!-- ========================================= -->
+<!-- SIM PERGUDANGAN | PROJECT DOCUMENTATION  -->
+<!-- Developer: M. Fais Maulana               -->
+<!-- ========================================= -->
+
 <div align="center">
+
+<img src="./sim-pergudangan-banner.png" width="100%" alt="SIM Pergudangan Banner"/>
+
+<br/>
 
 # 📦 SIM PERGUDANGAN
 
@@ -11,11 +20,11 @@
 <img src="https://img.shields.io/badge/STATUS-PROTOTYPE-00C853?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
 
 <p>
-Sistem informasi untuk membantu pengelolaan data barang,
+Sistem informasi untuk pengelolaan data barang,
 pencatatan barang masuk dan keluar, monitoring stok,
 serta penyusunan laporan pergudangan.
 </p>
@@ -28,9 +37,9 @@ serta penyusunan laporan pergudangan.
 
 SIM Pergudangan merupakan prototype aplikasi berbasis web yang dikembangkan untuk menyimulasikan proses pengelolaan informasi pergudangan.
 
-Proyek ini dirancang untuk membantu proses administrasi gudang melalui pengelolaan data barang, pencatatan aktivitas barang masuk dan keluar, monitoring persediaan, serta penyajian laporan.
+Aplikasi ini dirancang untuk membantu proses administrasi gudang melalui pengelolaan data barang, pencatatan aktivitas barang masuk dan keluar, monitoring persediaan, serta penyajian laporan.
 
-Pengembangan proyek ini mengacu pada pemahaman proses administrasi dan manajemen persediaan barang di lingkungan pergudangan.
+Proyek ini dikembangkan sebagai implementasi pembelajaran mengenai sistem informasi, manajemen persediaan, dan pengembangan aplikasi berbasis web.
 
 ### 🎯 Project Objectives
 
@@ -39,45 +48,105 @@ Pengembangan proyek ini mengacu pada pemahaman proses administrasi dan manajemen
 - Membantu monitoring persediaan barang.
 - Mendukung kegiatan stock opname.
 - Menyediakan laporan aktivitas pergudangan.
-- Menerapkan konsep sistem informasi dalam proses operasional.
+- Menerapkan konsep sistem informasi dalam proses administrasi.
 
 ---
 
 ## ⚙️ MAIN FEATURES
 
-| No. | Modul | Deskripsi |
-|---|---|---|
-| 01 | Data Barang | Pengelolaan katalog dan informasi barang. |
-| 02 | Barang Masuk | Pencatatan penerimaan barang ke gudang. |
-| 03 | Barang Keluar | Pencatatan pengeluaran barang dari gudang. |
-| 04 | Stok & Opname | Monitoring persediaan dan pemeriksaan stok. |
-| 05 | Laporan | Penyajian laporan barang masuk dan keluar. |
-| 06 | Lokasi Gudang | Pengelolaan informasi lokasi penyimpanan. |
-| 07 | Pengguna & Pengaturan | Pengelolaan pengguna dan konfigurasi sistem. |
+<table>
+<tr>
+<td width="50%">
+
+### 📦 01. Data Barang
+
+Pengelolaan katalog dan informasi barang.
+
+</td>
+<td width="50%">
+
+### 📥 02. Barang Masuk
+
+Pencatatan penerimaan barang ke gudang.
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 📤 03. Barang Keluar
+
+Pencatatan pengeluaran barang dari gudang.
+
+</td>
+<td>
+
+### 📊 04. Stok & Opname
+
+Monitoring persediaan dan pemeriksaan stok.
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 📑 05. Laporan
+
+Penyajian laporan barang masuk dan keluar.
+
+</td>
+<td>
+
+### 📍 06. Lokasi Gudang
+
+Pengelolaan informasi lokasi penyimpanan.
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### ⚙️ 07. Pengguna & Pengaturan
+
+Pengelolaan pengguna dan konfigurasi sistem.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🖥️ SYSTEM WORKFLOW
+## 🔄 SYSTEM WORKFLOW
 
-### 1. Data Barang
+<div align="center">
 
-Pengguna mengelola informasi barang sebagai dasar pencatatan persediaan.
+**DATA BARANG**
 
-### 2. Barang Masuk
+⬇️
 
-Setiap penerimaan barang dicatat ke dalam sistem untuk memperbarui informasi persediaan.
+**BARANG MASUK**
 
-### 3. Barang Keluar
+⬇️
 
-Pengeluaran barang dicatat agar jumlah stok dapat diperbarui sesuai aktivitas yang dilakukan.
+**BARANG KELUAR**
 
-### 4. Stok & Opname
+⬇️
 
-Pengguna dapat memantau persediaan dan melakukan simulasi pemeriksaan stok.
+**MONITORING STOK & OPNAME**
 
-### 5. Laporan
+⬇️
 
-Sistem menyajikan informasi aktivitas barang masuk dan barang keluar untuk membantu proses administrasi dan monitoring.
+**LAPORAN PERGUDANGAN**
+
+</div>
+
+### Workflow Description
+
+1. Data barang dikelola sebagai dasar informasi persediaan.
+2. Barang masuk dicatat ketika terjadi penerimaan barang.
+3. Barang keluar dicatat ketika terjadi pengeluaran barang.
+4. Informasi stok digunakan untuk monitoring persediaan.
+5. Laporan digunakan untuk melihat aktivitas barang masuk dan keluar.
 
 ---
 
@@ -86,42 +155,40 @@ Sistem menyajikan informasi aktivitas barang masuk dan barang keluar untuk memba
 ### Frontend
 
 <p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
 
 ### Data Storage
 
 <p>
-<img src="https://img.shields.io/badge/LocalStorage-Browser%20Storage-00C853?style=flat-square"/>
+<img src="https://img.shields.io/badge/LocalStorage-Browser%20Storage-00C853?style=for-the-badge"/>
 </p>
 
 ### Development Tools
 
 <p>
-<img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
 ---
 
 ## 📂 PROJECT STRUCTURE
 
-Struktur utama proyek:
-
 ```text
 sim-pergudangan/
 │
+├── .github/
+│
+├── sim-pergudangan-banner.png
+│
 ├── index.html
-├── css/
-├── js/
-├── assets/
+│
 └── README.md
 ```
-
-Catatan: struktur folder di atas merupakan gambaran umum. Sesuaikan dengan struktur file aktual di repository.
 
 ---
 
@@ -147,8 +214,6 @@ Buka folder proyek menggunakan Visual Studio Code.
 
 Buka file `index.html` menggunakan browser atau melalui ekstensi Live Server di Visual Studio Code.
 
-Tidak memerlukan konfigurasi server khusus untuk menjalankan prototype lokal ini.
-
 ---
 
 ## 💾 DATA MANAGEMENT
@@ -162,7 +227,7 @@ Karakteristik penyimpanan:
 - Data simulasi tidak terhubung dengan sistem internal perusahaan.
 - Data dapat berbeda antara browser atau perangkat.
 
-**Important:** Prototype ini ditujukan untuk simulasi dan pembelajaran, bukan untuk transaksi operasional produksi.
+**Note:** Prototype ini ditujukan untuk simulasi dan pembelajaran, bukan untuk transaksi operasional produksi.
 
 ---
 
@@ -215,8 +280,10 @@ Warehouse Administrator | Aspiring IT Support
 <img src="https://img.shields.io/badge/Email-Contact-0078D4?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<br/>
+<br/><br/>
 
-**BUILDING SYSTEMS · SOLVING PROBLEMS · LEARNING EVERY DAY**
+### BUILDING SYSTEMS · SOLVING PROBLEMS · LEARNING EVERY DAY
+
+*Turning knowledge into practical solutions.*
 
 </div>
