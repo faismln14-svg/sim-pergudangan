@@ -46,6 +46,63 @@ Proyek ini menggunakan studi simulasi lingkungan pergudangan PT Mulia Industrind
 
 Proyek dikembangkan sebagai implementasi pembelajaran mengenai sistem informasi, manajemen persediaan, dan pengembangan aplikasi berbasis web.
 
+## 🖥️ APPLICATION SCREENSHOTS
+
+Berikut merupakan dokumentasi tampilan aplikasi SIM Pergudangan yang dikembangkan sebagai prototype sistem informasi manajemen persediaan.
+
+### 01. Login Page
+<p align="center">
+  <img src="./login.png" width="100%" alt="SIM Pergudangan Login Page">
+</p>
+
+### 02. Dashboard
+<p align="center">
+  <img src="./dashboard.png" width="100%" alt="SIM Pergudangan Dashboard">
+</p>
+
+### 03. Data Barang
+<p align="center">
+  <img src="./data-barang.png" width="100%" alt="Data Barang">
+</p>
+
+### 04. Barang Masuk
+<p align="center">
+  <img src="./barang-masuk.png" width="100%" alt="Barang Masuk">
+</p>
+
+### 05. Barang Keluar
+<p align="center">
+  <img src="./barang-keluar.png" width="100%" alt="Barang Keluar">
+</p>
+
+### 06. Laporan Persediaan
+<p align="center">
+  <img src="./laporan.png" width="100%" alt="Laporan Persediaan">
+</p>
+
+---
+
+## 📌 PROJECT HIGHLIGHTS
+
+- Dashboard monitoring persediaan.
+- Pengelolaan data barang.
+- Pencatatan barang masuk dan keluar.
+- Monitoring stok dan stock opname.
+- Pengelolaan lokasi gudang.
+- Penyusunan laporan persediaan.
+
+---
+
+<p align="center">
+  <b>SIM PERGUDANGAN</b><br>
+  Warehouse Management Information System
+  <br><br>
+  Developed by <b>M. Fais Maulana</b>
+  <br>
+  Informatics Engineering Student | Aspiring IT Support
+</p>
+
+
 ### 🎯 Project Objectives
 
 - Mempermudah pengelolaan data barang.
